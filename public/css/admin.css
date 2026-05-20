@@ -1,0 +1,292 @@
+body {
+    background: #f4f6f8;
+    font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #2c3e50;
+    position: fixed;
+    left: 0;
+    top: 0;
+    color: #ecf0f1;
+    overflow-y: auto;
+}
+
+.sidebar-brand {
+    padding: 20px;
+    font-weight: 800;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-style: italic;
+}
+
+.sidebar .nav-link {
+    color: #ecf0f1;
+    padding: 12px 20px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: #34495e;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+.admin-topbar {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.admin-topbar h4,
+.card-header,
+.login-card h3 {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-style: italic;
+}
+
+.stat-card {
+    border-left: 4px solid #3498db;
+}
+
+.stat-card h3 {
+    margin: 8px 0 0;
+    font-weight: 800;
+}
+
+.badge-pending { background: #f39c12; }
+.badge-paid { background: #27ae60; }
+.badge-processing { background: #3498db; }
+.badge-shipped { background: #9b59b6; }
+.badge-completed { background: #2ecc71; }
+.badge-cancelled { background: #e74c3c; }
+
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #ddd;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -26px;
+    top: 0;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #3498db;
+    border: 2px solid #fff;
+}
+
+.admin-login-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #2c3e50, #111827);
+}
+
+.login-card {
+    width: min(420px, calc(100% - 32px));
+    background: #fff;
+    border-radius: 8px;
+    padding: 32px;
+}
+
+.admin-thumb {
+    width: 58px;
+    height: 58px;
+    border-radius: 8px;
+    background: #e8edf2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-weight: 800;
+}
+
+.admin-thumb.wide {
+    width: 110px;
+}
+
+.admin-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preview-grid {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.preview-grid img,
+.existing-image img {
+    width: 86px;
+    height: 86px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+.existing-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.existing-image {
+    display: grid;
+    gap: 4px;
+    font-size: .75rem;
+}
+
+.color-preview {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: #ff0000;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.summary-line.total {
+    font-size: 1.15rem;
+    border-bottom: 0;
+}
+
+.banner-list {
+    display: grid;
+    gap: 12px;
+}
+
+.banner-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px;
+    background: #fff;
+}
+
+.drag-handle {
+    cursor: grab;
+    color: #64748b;
+    font-weight: 800;
+}
+
+trix-editor {
+    min-height: 220px;
+}
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .admin-topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* [ADMIN_THEME_INDIE_SUGAR] Lapisan tema admin agar selaras dengan toko gula indie. */
+:root {
+    --admin-molasses: #3b2318;
+    --admin-caramel: #a55f2a;
+    --admin-gold: #d6a84f;
+    --admin-cream: #fff8ea;
+    --admin-cane: #5c6f45;
+}
+
+body {
+    background:
+        linear-gradient(90deg, rgba(59, 35, 24, .035) 1px, transparent 1px),
+        linear-gradient(0deg, rgba(59, 35, 24, .035) 1px, transparent 1px),
+        var(--admin-cream);
+    background-size: 34px 34px;
+    font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.sidebar {
+    background: linear-gradient(180deg, var(--admin-molasses), #1d1712);
+}
+
+.sidebar-brand {
+    color: #f8d984;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: rgba(214, 168, 79, .18);
+    color: #fff8ea;
+}
+
+.admin-topbar,
+.card,
+.login-card,
+.banner-row {
+    background: rgba(255, 253, 247, .95);
+    border-color: rgba(59, 35, 24, .14);
+}
+
+.btn-primary {
+    background: var(--admin-caramel);
+    border-color: var(--admin-caramel);
+}
+
+.btn-primary:hover {
+    background: var(--admin-molasses);
+    border-color: var(--admin-molasses);
+}
+
+.stat-card {
+    border-left-color: var(--admin-gold);
+}
+
+.admin-login-body {
+    background:
+        radial-gradient(circle at 28% 26%, rgba(214, 168, 79, .34), transparent 30%),
+        linear-gradient(135deg, var(--admin-molasses), #1d1712);
+}

@@ -1,0 +1,16 @@
+{
+  "name": "GulaEdan",
+  "short_name": "GulaEdan",
+  "description": "Gula artisan nusantara untuk kopi, kue, dan dapur rumah.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8ea",
+  "theme_color": "#3b2318",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
